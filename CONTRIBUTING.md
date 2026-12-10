@@ -1,7 +1,7 @@
 # EaseUS Data Recovery
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/EaseUS-Data-Recovery-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/EaseUS-Data-Recovery-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 EaseUS Data Recovery is a Windows tool that recovers lost, deleted, or formatted files from hard drives, SSDs, USB drives, and memory cards.
